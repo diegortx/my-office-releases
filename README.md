@@ -1,6 +1,6 @@
 # Meu Escritório
 
-App para Mac e Windows que gerencia vários agentes do Claude Code e do Codex, cada um no seu terminal.
+App para Mac e Windows que gerencia vários agentes do Claude Code, do Codex, do Grok e do OpenCode, cada um no seu terminal.
 
 **[Baixar a versão mais nova](../../releases/latest)**
 
@@ -17,7 +17,9 @@ O app ainda não tem a assinatura paga da Apple nem a da Microsoft, por isso o s
 - **Windows:** no aviso do SmartScreen, clique em "Mais informações" e em "Executar assim mesmo".
 
 ## O que é preciso ter
-- [Claude Code](https://code.claude.com/docs/en/setup) ou Codex, já com a sua conta
+- Uma conta em pelo menos um deles: Claude Code, Codex ou Grok, ou um token da OpenRouter para usar o OpenCode
 - [Git](https://git-scm.com/downloads)
 
-Depois de instalado, o app avisa no topo quando há versão nova.
+Na primeira abertura, o app mostra o que falta no computador e instala o que você marcar. O login é feito no terminal de cada agente.
+
+Quando há versão nova, o menu **···** mostra um ponto. Para atualizar, abra **··· → Atualizações**.
