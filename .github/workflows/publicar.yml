@@ -1,0 +1,22 @@
+# Recebe os instaladores na branch "envio" e cria a versão. Quem envia é o repositório do código.
+name: Publicar
+on:
+  push:
+    branches: [envio]
+permissions:
+  contents: write
+concurrency:
+  group: publicar
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          V="v$(jq -r .version pacotes/latest.json)"
+          if [ "$(gh release view "$V" --json isDraft --jq .isDraft 2>/dev/null)" = "false" ]; then echo "$V já publicada"; exit 0; fi
+          gh release delete "$V" --yes 2>/dev/null || true
+          gh release create "$V" pacotes/* --target main --title "$V" --notes-file notas.md --latest

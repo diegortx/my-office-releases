@@ -1,0 +1,12 @@
+- Um “?” ao lado de cada recurso explica o que ele faz e quando usar; o do topo abre a Ajuda, com busca. Dá para esconder em Aparência
+- Cérebro do projeto: o que um agente descobre serve aos outros, de qualquer modelo ou workspace, sem misturar projetos
+- Janela Memória, no menu ···: explica tudo com desenhos, mostra as notas de cada projeto para você corrigir ou apagar, a economia e a saúde
+- Caderno da tarefa: o pedido original, o que foi feito e o que falta voltam inteiros depois de cada resumo
+- Depois de uma hora parado, o agente volta em uma conversa nova e leve; a anterior fica a um clique
+- O tamanho da conversa aparece com cor, e agora ela é resumida em 250 mil tokens, não mais em 400 mil
+- Todos os valores da memória podem ser mudados em Ajustes, com o padrão à vista
+- Aviso quando dois workspaces trabalham na mesma pasta
+- Conferir antes de entregar: o app roda os testes do projeto e devolve a falha para o agente arrumar. Se quiser, outra IA também confere
+- Desfazer o último pedido: escolha quais arquivos voltam a como estavam, e refaça se mudar de ideia
+- Telegram: mande foto ou print para o agente analisar, ou peça para ver a tela e ele manda a imagem
+- Telegram: mande áudio e o agente recebe em texto. Ligue em Conectar no Telegram, no computador
